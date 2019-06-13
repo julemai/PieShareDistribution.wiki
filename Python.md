@@ -28,3 +28,15 @@ np.sum(rand[:,:],axis=1)     # [ 1.  1.  1.]
 ```
 
 ### Sample N weights providing (N-1) uniformly sampled random numbers
+
+For most applications such as Sensitivity Analysis, however, the method is providing the user with random numbers distributed between 0 and 1 that need to be used to perform the analysis. 
+
+Hence, the algorithm allows you to provide a matrix of random numbers _rr_ (_M_ rows and _N-1_ columns) that will be transformed into _N_ weights that will sum up to 1.0. 
+
+```python
+np.random.seed(seed=12345)
+M = 3    # number of random number sets
+N = 5    # number of random numbers that need to sum up to 1.0
+rr = np.random.rand(M,N-1)
+rand = PieShareDistribution(M, N, remainder=True, randomnumbers=rr)
+```
