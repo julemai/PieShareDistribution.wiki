@@ -10,11 +10,9 @@ where w<sub>1</sub> is uniformly sampled between 0 and 1 and w<sub>2</sub> is se
 
 With more options more complicated. As an example, we want to sample soil textures and have the three options (A<sub>1</sub>) sand content, (A<sub>2</sub>) silt, and (A<sub>3</sub>) clay content. The weight of each option are w<sub>1</sub>, w<sub>2</sub>, and w<sub>3</sub>. They need to sum up to 1. The order of weights should not matter, i.e. a high sand content should be as likely as a high clay or silt content. We hence want to uniformly sample from the sand-silt-clay classification diagram.
 
-A common strategy (**references**) is to sample the first weight _w<sub>1</sub> ~ U[0,1]_. Then sample the next weight in the remaining range _w<sub>2</sub> ~ U[0,1-w<sub>1</sub>]_. The last weight is then set as the remainder _w<sub>3</sub> = 1-w<sub>1</sub>-w<sub>2</sub>_ to obtain a sum of 1. 
-
 ### Naïve Sampling Strategy
 
-This **naïve approach** can be extended to any number _N_ of alternatives and weights:
+A common strategy (**references**) is to sample the first weight _w<sub>1</sub> ~ U[0,1]_. Then sample the next weight in the remaining range _w<sub>2</sub> ~ U[0,1-w<sub>1</sub>]_. The last weight is then set as the remainder _w<sub>3</sub> = 1-w<sub>1</sub>-w<sub>2</sub>_ to obtain a sum of 1. This naïve approach can be extended to any number _N_ of alternatives and weights:
 ```
       w_1 ~ U[0,1]
       w_2 ~ U[0,1-w_1] 
@@ -28,7 +26,7 @@ The problem is that the distribution functions of the weights are not identical,
 
 ### Proposed Sampling Strategy
 
-We hence propose the **revised sampling strategy** from the Pie Share Distribution to obtain _N_ weights for _N_ alternatives that are all identically distributed (see Figure 1 Panels E-G) leading to a uniform sampling of the full domain (See Figure 1 Panel H). The proposed transformation of _(N-1)_ uniformly sampled random numbers _r<sub>i</sub> ~ U[0,1], i=1,..,(N-1)_ is as follows:
+We hence propose the revised sampling strategy from the Pie Share Distribution to obtain _N_ weights for _N_ alternatives that are all identically distributed (see Figure 1 Panels E-G) leading to a uniform sampling of the full domain (See Figure 1 Panel H). The proposed transformation of _(N-1)_ uniformly sampled random numbers _r<sub>i</sub> ~ U[0,1], i=1,..,(N-1)_ is as follows:
 
 ```
       w_1 ~ (1)            *(1-(1-r_1)**(1/(N-1)))
