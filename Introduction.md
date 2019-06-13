@@ -12,6 +12,8 @@ With more options more complicated. As an example, we want to sample soil textur
 
 A common strategy (**references**) is to sample the first weight _w<sub>1</sub> ~ U[0,1]_. Then sample the next weight in the remaining range _w<sub>2</sub> ~ U[0,1-w<sub>1</sub>]_. The last weight is then set as the remainder _w<sub>3</sub> = 1-w<sub>1</sub>-w<sub>2</sub>_ to obtain a sum of 1. 
 
+### Naïve Sampling Strategy
+
 This **naïve approach** can be extended to any number _N_ of alternatives and weights:
 ```
       w_1 ~ U[0,1]
@@ -24,6 +26,8 @@ This **naïve approach** can be extended to any number _N_ of alternatives and w
 
 The problem is that the distribution functions of the weights are not identical, leading to the fact that the order of the alternatives matters (large values of the first alternative/weight are always more likely than large weights of the last alternative). This can be seen in the histograms when three weights are sampled following this approach (Figure 1 Panels A-C). This in turn means for the soil texture example that the sand-silt-clay classification diagram is not sampled uniformly (Figure 1 Panel D).
 
+### Proposed Sampling Strategy
+
 We hence propose the **revised sampling strategy** from the Pie Share Distribution to obtain _N_ weights for _N_ alternatives that are all identically distributed (see Figure 1 Panels E-G) leading to a uniform sampling of the full domain (See Figure 1 Panel H). The proposed transformation of _(N-1)_ uniformly sampled random numbers _r<sub>i</sub> ~ U[0,1], i=1,..,(N-1)_ is as follows:
 
 ```
@@ -34,6 +38,8 @@ We hence propose the **revised sampling strategy** from the Pie Share Distributi
       ...
       w_N = 1-w_1-w_2-...-w_(N-1)$
 ```
+
+The _N_ weights will be all identically distributed with the probability density function _f(x) = N * (1-x)**(N-1)_.
 
 <figure>
     <p align="center">
