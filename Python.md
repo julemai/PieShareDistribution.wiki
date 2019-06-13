@@ -1,4 +1,4 @@
-The Python script can be used as follows to create _M_ sets each containing _N_ random values that sum up to _C_:
+The Python script can be used as follows to create _M_ sets each containing _N_ random values that sum up to 1.0:
 
 ```python
 import numpy as np
@@ -8,10 +8,9 @@ np.random.seed(seed=12345)
 
 M = 3      # number of random number sets
 N = 5      # number of random numbers that need to sum up to C
-C = 3.0    # value of sum of N random numbers of one set
 
 # matrix of random sets (# rows = M, # of columns = N) 
-rand = PieShareDistribution(M, N, C, remainder=True)
+rand = PieShareDistribution(M, N, remainder=True)
 ```  
 
 The matrix contains _M=3_ sets each containing _N=5_ values:
@@ -21,7 +20,7 @@ rand[1,:]    # [ 0.60757194  1.60624723  0.32318579  0.34674005  0.11625498]
 rand[2,:]    # [ 0.87384856  1.40702379  0.00302248  0.07622537  0.63987979]
 ```
 
-They all sum up to _C=3.0_:   
+They all sum up to 1.0:   
 ```python
-np.sum(rand[:,:],axis=1)     # [ 3.  3.  3.]
+np.sum(rand[:,:],axis=1)     # [ 1.  1.  1.]
 ```
