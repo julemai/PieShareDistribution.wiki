@@ -8,3 +8,5 @@ Funded under IMPC project of Global Water Futures program.
 Table of contents
 
 - [[Home]]
+- [[Introduction]]
+- [[Python]]
