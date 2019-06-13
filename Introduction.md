@@ -1,8 +1,15 @@
-Let's assume we have _N_ options _A<sub>1</sub>_, _A<sub>2</sub>_, ..., _A<sub>N</sub>_ and look for a linear combination of these options. Every combination is desired to be equally likely. Hence we look for weights for these options. The weights need to sum up to one.
+Let's assume you want to share a pie with _N_ people and the size of slices should be randomly drawn while making sure that nobody gets favoured. The size of slices can be interpreted as weights. Each weight need to between 0 and 1 while all the _N_ weights need to sum up to 1 because we have unfortunately only one cake. 
 
-* if we have two options, it's easy: $f = w_1 \cdot A_1 +  (c-w_1) \cdot A_2$ where we randomly sample $w_1 \sim \mathcal{U}[0,c]$ and $w_2$ is the remainder ($c-w_1$)
-* with more options more complicated
-* example: we want to sample soil textures and have the three options ($A_1$) sand content, ($A_2$) silt, and ($A_3$) clay content. The percentage of each option are $w_1$, $w_2$, and $w_3$. They need to sum up to 1. The order of weights should not matter, i.e. a high sand content should be as likely as a high clay or silt content. hence we want to uniformly sample from the sand-silt-clay classification diagram
+We are looking for a way to sample weights randomly were all _N_ weights are identically distributed. The distribution of cake slices is the same for every of the _N_ people who decided to share the cake.
+
+Mathematically speaking, we look for a linear combination of _N_ alternatives. If we have two options A<sub>1</sub> and A<sub>2</sub>, we are looking for two weights w<sub>1</sub> and w<sub>2</sub> to obtain:
+```
+f = w<sub>1</sub> * A<sub>1</sub> + w<sub>2</sub> * A<sub>2</sub>
+``` 
+where w<sub>1</sub> is uniformly sampled between 0 and 1 and w<sub>2</sub> is set to (1-w<sub>1</sub>).
+
+With more options more complicated. As an example, we want to sample soil textures and have the three options (A<sub>1</sub>) sand content, (A<sub>2</sub>) silt, and (A<sub>3</sub>) clay content. The weight of each option are w<sub>1</sub>, w<sub>2</sub>, and w<sub>3</sub>. They need to sum up to 1. The order of weights should not matter, i.e. a high sand content should be as likely as a high clay or silt content. We hence want to uniformly sample from the sand-silt-clay classification diagram.
+
 * one common approach strategy (references) is to sample the first weight $w_1 \sim \mathcal{U}[0,1]$. then sample the next weight in the remaining range $w_2 \sim \mathcal{U}[0,1-w_1]$. The last weight is then set as the remainder $w_3 = 1-w_1-w_2$ to obtain a sum of 1. 
 * This approach can be extended to any target constant $c$: <br> $w_1 \sim \mathcal{U}[0,c]$, $w_2 \sim \mathcal{U}[0,c-w_1]$, $w_3 = c-w_1-w_2$
 * And can also be extended to $N$ alternatives and weights:  <br>
