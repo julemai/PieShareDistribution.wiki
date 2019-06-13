@@ -15,13 +15,13 @@ rand = PieShareDistribution(M, N, C, remainder=True)
 ```  
 
 The matrix contains _M=3_ sets each containing _N=5_ values:
-```
+```python
 rand[0,:]    # [ 1.45478257  0.18399595  0.13153194  0.25154563  0.9781439 ]   
 rand[1,:]    # [ 0.60757194  1.60624723  0.32318579  0.34674005  0.11625498]
 rand[2,:]    # [ 0.87384856  1.40702379  0.00302248  0.07622537  0.63987979]
 ```
 
 They all sum up to _C=3.0_:   
-```
+```python
 np.sum(rand[:,:],axis=1)     # [ 3.  3.  3.]
 ```
