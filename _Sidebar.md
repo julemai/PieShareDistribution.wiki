@@ -10,3 +10,4 @@ Table of contents
 - [[Home]]
 - [[Introduction]]
 - [[Python]]
+- [[R]]
