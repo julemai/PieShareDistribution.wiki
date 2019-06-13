@@ -27,5 +27,5 @@ They all sum up to 1.0:
 np.sum(rand[:,:],axis=1)     # [ 1.  1.  1.]
 ```
 
-### Sample N weights summing up to 1 providing (N-1) uniformly sampled random numbers
+### Sample N weights providing (N-1) uniformly sampled random numbers
 
