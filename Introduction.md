@@ -12,7 +12,7 @@ With more options more complicated. As an example, we want to sample soil textur
 
 ### Naïve Sampling Strategy
 
-A common strategy (**references**) is to sample the first weight _w<sub>1</sub> ~ U[0,1]_. Then sample the next weight in the remaining range _w<sub>2</sub> ~ U[0,1-w<sub>1</sub>]_. The last weight is then set as the remainder _w<sub>3</sub> = 1-w<sub>1</sub>-w<sub>2</sub>_ to obtain a sum of 1. This naïve approach can be extended to any number _N_ of alternatives and weights:
+One strategy could be to sample the first weight _w<sub>1</sub> ~ U[0,1]_. Then sample the next weight in the remaining range _w<sub>2</sub> ~ U[0,1-w<sub>1</sub>]_. The last weight is then set as the remainder _w<sub>3</sub> = 1-w<sub>1</sub>-w<sub>2</sub>_ to obtain a sum of 1. This naïve approach can be extended to any number _N_ of alternatives and weights:
 ```
       w_1 ~ U[0,1]
       w_2 ~ U[0,1-w_1] 
