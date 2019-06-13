@@ -24,3 +24,19 @@ They all sum up to 1.0:
 ```python
 np.sum(rand[:,:],axis=1)     # [ 1.  1.  1.]
 ```
+
+If the remainder is chosen not to be returned:
+```python
+# matrix of random sets (# rows = M, # of columns = N) 
+rand = PieShareDistribution(M, N, remainder=False)
+```
+
+... the results will contain only _N-1_ values per set and the user can derive the remainder themselves:
+```python
+# matrix of random sets (# rows = M, # of columns = N) 
+rand = PieShareDistribution(M, N, remainder=False)
+
+rand[0,:]    # [ 1.45478257  0.18399595  0.13153194  0.25154563]   
+rand[1,:]    # [ 0.60757194  1.60624723  0.32318579  0.34674005]
+rand[2,:]    # [ 0.87384856  1.40702379  0.00302248  0.07622537]
+```  
