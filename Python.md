@@ -18,8 +18,8 @@ rand = PieShareDistribution(M, N, remainder=True)
 The matrix contains _M=3_ sets each containing _N=5_ values:
 ```python
 rand[0,:]    # [ 1.45478257  0.18399595  0.13153194  0.25154563  0.9781439 ]   
-rand[1,:]    # [ 0.60757194  1.60624723  0.32318579  0.34674005  0.11625498]
-rand[2,:]    # [ 0.87384856  1.40702379  0.00302248  0.07622537  0.63987979]
+rand[1,:]    # [ 0.18915093  0.21120041  0.4866893   0.07378246  0.03917689]
+rand[2,:]    # [ 0.29212136  0.21071729  0.24744715  0.24005194  0.00966226]
 ```
 
 They all sum up to 1.0:   
@@ -28,4 +28,3 @@ np.sum(rand[:,:],axis=1)     # [ 1.  1.  1.]
 ```
 
 ### Sample N weights providing (N-1) uniformly sampled random numbers
-
