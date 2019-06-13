@@ -21,7 +21,7 @@ They all sum up to 1.0:
 
 For most applications such as Sensitivity Analysis, however, the method is providing the user with random numbers distributed between 0 and 1 that need to be used to perform the analysis. 
 
-Hence, the algorithm allows you to provide a matrix of random numbers _rr_ (_M_ rows and _N-1_ columns) that will be transformed into _N_ weights that will sum up to 1.0. 
+Hence, the algorithm allows you to provide a matrix of random numbers _R_ (_M_ rows and _N-1_ columns) that will be transformed into _N_ weights that will sum up to 1.0. 
 
 ```R
 # some code
