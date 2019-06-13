@@ -1,5 +1,3 @@
-## Introduction
-
 * assume we have $N$ options $A_1$, $A_2$, $\ldots$, $A_N$ and look for a linear combination of these options
 * every combination is desired to be equally likely
 * hence we look for weights for these options
