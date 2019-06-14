@@ -1,14 +1,18 @@
-Let's assume you want to share a pie with _N_ people and the size of slices should be randomly drawn while making sure that nobody gets favoured. The size of slices can be interpreted as weights. Each weight need to between 0 and 1 while all the _N_ weights need to sum up to 1 because we have unfortunately only one cake. 
+Let's assume you want to share a pie with _N_ people and the size of slices should be randomly drawn while making sure that nobody gets favoured. The size of slices can be interpreted as weights. Each weight need to be between 0 and 1 while all the _N_ weights need to sum up to 1 because we have unfortunately only one cake. 
 
-We are looking for a way to sample weights randomly were all _N_ weights are identically distributed. The distribution of cake slices is the same for every of the _N_ people who decided to share the cake.
+We are looking for a way to sample weights randomly with all _N_ weights being identically distributed. Means we want the distribution of cake slices to be the same for each of the _N_ people who decided to share the cake.
 
 Mathematically speaking, we look for a linear combination of _N_ alternatives. If we have two options A<sub>1</sub> and A<sub>2</sub>, we are looking for two weights w<sub>1</sub> and w<sub>2</sub> to obtain:
 ```
-      f = w_1 * A_1 + w_2 * A_2
+      A = w_1 * A_1 + w_2 * A_2
 ``` 
 where w<sub>1</sub> is uniformly sampled between 0 and 1 and w<sub>2</sub> is set to (1-w<sub>1</sub>).
 
-With more options more complicated. As an example, we want to sample soil textures and have the three options (A<sub>1</sub>) sand content, (A<sub>2</sub>) silt, and (A<sub>3</sub>) clay content. The weight of each option are w<sub>1</sub>, w<sub>2</sub>, and w<sub>3</sub>. They need to sum up to 1. The order of weights should not matter, i.e. a high sand content should be as likely as a high clay or silt content. We hence want to uniformly sample from the sand-silt-clay classification diagram.
+With more options it is more complicated. As an example, we want to sample soil textures. We therefore have the three options (A<sub>1</sub>) sand content, (A<sub>2</sub>) silt, and (A<sub>3</sub>) clay content. The weight for each option is w<sub>1</sub>, w<sub>2</sub>, and w<sub>3</sub>, respectively. The weights need to sum up to 1. The soil texture is then:
+```
+      texture = w_1 * A_1 + w_2 * A_2 + w_3 * A_3
+```
+The order of weights should not matter, i.e. a high sand content should be as likely as a high clay or silt content. This means we want to uniformly sample from the sand-silt-clay classification diagram.
 
 ### Naïve Sampling Strategy
 
