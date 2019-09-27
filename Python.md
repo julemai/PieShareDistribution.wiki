@@ -4,6 +4,7 @@ The Python script can be used as follows to create _M_ sets each containing _N_ 
 
 ```python
 import numpy as np
+import PieShareDistribution
 
 # make sure we get for this example reproducible results
 np.random.seed(seed=12345)
