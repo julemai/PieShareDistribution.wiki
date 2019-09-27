@@ -4,7 +4,7 @@ The Python script can be used as follows to create _M_ sets each containing _N_ 
 
 ```python
 import numpy as np
-import PieShareDistribution
+import PieShareDistribution as PSD
 
 # make sure we get for this example reproducible results
 np.random.seed(seed=12345)
@@ -13,7 +13,7 @@ M = 3      # number of random number sets
 N = 5      # number of random numbers that need to sum up to C
 
 # matrix of random sets (# rows = M, # of columns = N) 
-rand = PieShareDistribution(M, N, remainder=True)
+rand = PSD(M, N, remainder=True)
 ```  
 
 The matrix contains _M=3_ sets each containing _N=5_ values:
