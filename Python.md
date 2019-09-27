@@ -13,7 +13,7 @@ M = 3      # number of random number sets
 N = 5      # number of random numbers that need to sum up to C
 
 # matrix of random sets (# rows = M, # of columns = N) 
-rand = PSD(M, N, remainder=True)
+rand = PSD.PieShareDistribution(M, N, remainder=True)
 ```  
 
 The matrix contains _M=3_ sets each containing _N=5_ values:
@@ -39,7 +39,7 @@ np.random.seed(seed=12345)
 M = 3    # number of random number sets
 N = 5    # number of random numbers that need to sum up to 1.0
 R = np.random.rand(M,N-1)
-rand = PieShareDistribution(M, N, remainder=True, randomnumbers=rr)
+rand = PSD.PieShareDistribution(M, N, remainder=True, randomnumbers=rr)
 ```
 
 The matrix contains _M=3_ sets each containing _N=5_ values:
