@@ -1,6 +1,6 @@
 ### Sample N weights summing up to 1
 
-The Python script can be used as follows to create _M_ sets each containing _N_ random values that sum up to 1.0:
+The R script can be used as follows to create _M_ sets each containing _N_ random values that sum up to 1.0:
 
 ```R
 # some code
