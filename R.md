@@ -3,11 +3,11 @@
 The following R commands can be used to create _M_ sets each containing _N_ random values that sum up to 1.0:
 
 ```R
-source("pie.share.dist.R")
+source("PieShareDistribution.R")
 set.seed(12345)
 M <- 3      # number of random number sets
 N <- 5      # number of random numbers that need to sum up to 1.0
-w <- pie.share.dist(N,M)
+w <- PieShareDistribution(N,M)
 ```  
 
 The matrix contains _M=3_ sets each containing _N=5_ values:
@@ -33,13 +33,13 @@ For most applications such as sensitivity analysis, however, the method is provi
 Hence, the algorithm allows you to provide a matrix of random numbers _R_ (_M_ rows and _N-1_ columns) that will be transformed into _N_ weights that will sum up to 1.0. 
 
 ```R
-source("pie.share.dist.R")
+source("PieShareDistribution.R")
 set.seed(12345)
 M <- 3      # number of random number sets
 N <- 5      # number of random numbers that need to sum up to 1.0
 R <- runif((N-1)*M,0,1)
 dim(R) <- c(M,N-1); #convert to matrix
-w <- pie.share.dist(N,M,randomnumbers=R)
+w <- PieShareDistribution(N,M,randomnumbers=R)
 ```
 
 The matrix contains _M=3_ sets each containing _N=5_ values:
