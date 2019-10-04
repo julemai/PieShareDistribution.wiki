@@ -61,7 +61,7 @@ The _N+1_ weights w<sub>i</sub> are identically distributed with the probability
     <img src="https://github.com/julemai/PieShareDistribution/wiki/images/figure_2.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 2</b>: First row (A-C) shows _N+1=3_ and second row (D-H) shows _N+1=5_ sampled weights (discrete histogram) atop of their according continuous PDF f<sub>N</sub>(w<sub>i</sub>). The number of samples drawn is _M=10,000_ in both cases.
+    <figcaption width="50%"> <b>Figure 2</b>: First row (A-C) shows <i>N+1=3</i> and second row (D-H) shows <i>N+1=5</i> sampled weights (discrete histogram) atop of their according continuous PDF f<sub>N</sub>(w<sub>i</sub>). The number of samples drawn is <i>M=10,000</i> in both cases.
     </figcaption>
     </font>
 </figure>
