@@ -41,9 +41,9 @@ We hence propose the revised sampling strategy from the Pie Share Distribution t
       w_N = 1-w_1-w_2-...-w_(N-1)$
 ```
 
-The _N_ weights are identically distributed with the probability density function:
+The _N+1_ weights w<sub>i</sub> are identically distributed with the probability density function:
 ```
-      f(x) = N * (1-x)**(N-1)
+      f<sub>N</sub>(w<sub>i</sub>) = N * (1-w<sub>i</sub>)**(N-1)
 ```
 
 <figure>
@@ -52,6 +52,16 @@ The _N_ weights are identically distributed with the probability density functio
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 1</b>: The sampling of three weights w<sub>1</sub>, w<sub>2</sub>, and w<sub>3</sub> is shown for a naive approach (row 1) and the proposed strategy (row 2). The distribution of the three weights is not identical using the naive method (A-C) but yields the same distribution for the three weights when the proposed method is applied (E-G). The ternary diagrams (D and H) show that the domain is uniformly sampled only when the proposed method is applied. The naive method favoring small weights for weights w<sub>2</sub> and w<sub>3</sub> which leads to a more dense sampling close to the upper edge of the ternary diagram.
+    </figcaption>
+    </font>
+</figure>
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/PieShareDistribution/wiki/images/figure_2.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 2</b>: First row (A-C) shows _N+1=3_ and second row (D-H) shows _N+1=5_ sampled weights (discrete histogram) atop of their according continuous PDF f<sub>N</sub>(w<sub>i</sub>). The number of samples drawn is _M=10,000_ in both cases.
     </figcaption>
     </font>
 </figure>
