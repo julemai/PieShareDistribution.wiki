@@ -56,6 +56,9 @@ The _N+1_ weights w<sub>i</sub> are identically distributed with the probability
     </font>
 </figure>
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
 <figure>
     <p align="center">
     <img src="https://github.com/julemai/PieShareDistribution/wiki/images/figure_2.png" width="70%" height="70%" />
@@ -65,6 +68,9 @@ The _N+1_ weights w<sub>i</sub> are identically distributed with the probability
     </figcaption>
     </font>
 </figure>
+
+<div class="paragraph"><p><br>
+<br></p></div>
 
 <figure>
     <p align="center">
