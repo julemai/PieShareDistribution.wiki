@@ -65,3 +65,13 @@ The _N+1_ weights w<sub>i</sub> are identically distributed with the probability
     </figcaption>
     </font>
 </figure>
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/PieShareDistribution/wiki/images/figure_3.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 3</b>: The mean absolute error (MAE) of the sampled distribution of the weights w<sub>i</sub> are shown for <i>N+1=3</i> (A-C) and <i>N+1=5</i> (D-H) weights drawing different numbers of samples <i>M</i>. The boxplots are derived by performing <I>N<sub>repl</sub>=100</i> independent sampling experiments where each time <i>M</i> samples of <i>N+1</i> weights have been drawn and compared to the analytical PDF f<sub>N</sub>(w<sub>i</sub>).
+    </figcaption>
+    </font>
+</figure>
