@@ -43,7 +43,7 @@ We hence propose the revised sampling strategy from the Pie Share Distribution t
 
 The _N+1_ weights w<sub>i</sub> are identically distributed with the probability density function:
 ```
-      f<sub>N</sub>(w<sub>i</sub>) = N * (1-w<sub>i</sub>)**(N-1)
+      f_N(w_i) = N * (1-w_i)**(N-1)
 ```
 
 <figure>
