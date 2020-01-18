@@ -38,7 +38,7 @@ We hence propose the revised sampling strategy from the Pie Share Distribution t
       w_3 ~ (1-w_1-w_2)    *(1-(1-r_3)**(1/(N-3)))
       w_4 ~ (1-w_1-w_2-w_3)*(1-(1-r_4)**(1/(N-4)))
       ...
-      w_N = 1-w_1-w_2-...-w_(N-1)$
+      w_N = 1-w_1-w_2-...-w_(N-1)
 ```
 
 The _N+1_ weights w<sub>i</sub> are identically distributed with the probability density function:
@@ -51,7 +51,7 @@ The _N+1_ weights w<sub>i</sub> are identically distributed with the probability
     <img src="https://github.com/julemai/PieShareDistribution/wiki/images/figure_4.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 1</b>: The sampling of three weights w<sub>1</sub>, w<sub>2</sub>, and w<sub>3</sub> is shown for a naive approach (row 1) and the proposed strategy (row 2). The distribution of the three weights is not identical using the naive method (A-C) but yields the same distribution for the three weights when the proposed method is applied (E-G). The ternary diagrams (D and H) show that the domain is uniformly sampled only when the proposed method is applied. The naive method favoring small weights for weights w<sub>2</sub> and w<sub>3</sub> which leads to a more dense sampling close to the upper edge of the ternary diagram.
+    <figcaption width="50%"> <b>Figure 1</b>: The sampling of three weights w<sub>1</sub>, w<sub>2</sub>, and w<sub>3</sub> is shown for the proposed strategy (row 1) and a naive approach (row 2). The distribution of the three weights is not identical using the naive method (E-G) but yields the same distribution for the three weights when the proposed method is applied (A-C). The ternary diagrams (D and H) show that the domain is uniformly sampled only when the proposed method is applied. The naive method favoring small weights for weights w<sub>2</sub> and w<sub>3</sub> which leads to a more dense sampling close to the upper edge of the ternary diagram.
     </figcaption>
     </font>
 </figure>
